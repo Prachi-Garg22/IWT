@@ -1,0 +1,67 @@
+/* Universal Selector */
+* {
+    font-family: Verdana, sans-serif;
+}
+
+/* Element Selector */
+p {
+    font-size: 14px;
+    color: #222222;
+    line-height: 1.5;
+    margin-top: 4px;
+    margin-bottom: 8px;
+}
+
+li {
+    font-size: 14px;
+    margin-bottom: 6px;
+    color: #333333;
+}
+
+/* Class Selectors for Colors & Units */
+.color-sample {
+    color: white;
+    margin-bottom: 8px;
+    font-weight: bold;
+    font-size: 14px;
+}
+
+.hex-color {
+    background-color: #d9534f;
+    width: 95%;
+    padding: 10px;
+}
+
+.rgb-color {
+    background-color: rgb(40, 167, 69);
+    font-size: 15px;
+    padding: 10px;
+}
+
+.name-color {
+    background-color: navy;
+    padding: 1em;
+}
+
+/* Class Selectors for Typography & Text Styling */
+.font-serif {
+    font-family: Georgia, serif;
+    font-size: 16px;
+}
+
+.text-bold-italic {
+    font-weight: bold;
+    font-style: italic;
+    color: #b30000;
+}
+
+.text-decorated {
+    text-decoration: underline;
+    text-align: left;
+}
+
+.text-spaced {
+    line-height: 1.7;
+    word-spacing: 4px;
+    text-align: justify;
+}
