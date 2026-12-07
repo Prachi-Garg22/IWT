@@ -1,0 +1,111 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Student Scholarship & Exam Verification Form - HTML5 Validation</title>
+</head>
+<body bgcolor="honeydew">
+
+  <header align="center">
+    <h2>STUDENT SCHOLARSHIP &amp; EXAM ELIGIBILITY VERIFICATION</h2>
+    <p><b>Academic Year 2026–2027</b> | <i>Complete all validated fields below to verify eligibility.</i></p>
+  </header>
+
+  <hr size="2" color="#000000">
+
+  <form>
+
+    <!-- Section 1: Identity & Security Verification -->
+    <fieldset>
+      <legend><b>1. Identity &amp; Security Credentials</b></legend>
+
+      <!-- pattern + minlength + maxlength -->
+      <label for="candidate"><b>Candidate Name (As per 10th Marksheet, 3–35 letters):</b></label><br>
+      <input type="text" id="candidate" name="candidate" size="95" minlength="3" maxlength="35" pattern="[A-Za-z ]+" title="Only uppercase/lowercase letters and spaces allowed" placeholder="Enter exact name as per certificate" required><br><br>
+
+      <!-- pattern for Application ID -->
+      <label for="appid"><b>Application Reference ID (Format: APP2026XXXX):</b></label><br>
+      <input type="text" id="appid" name="appid" size="95" minlength="11" maxlength="11" pattern="APP2026[0-9]{4}" title="Must start with APP2026 followed by 4 digits (e.g., APP20260412)" placeholder="e.g., APP20260412" required><br><br>
+
+      <!-- min and max date -->
+      <label for="examdate"><b>Preferred Entrance Exam Date (Jan 2027 – Mar 2027):</b></label><br>
+      <input type="date" id="examdate" name="examdate" min="2027-01-10" max="2027-03-25" required><br><br>
+
+      <!-- password with minlength, maxlength, pattern -->
+      <label for="pin"><b>6-Digit Security PIN (Numbers only):</b></label><br>
+      <input type="password" id="pin" name="pin" size="95" minlength="6" maxlength="6" pattern="[0-9]{6}" title="Enter exactly 6 numeric digits" placeholder="Enter 6-digit numeric PIN" required><br><br>
+
+      <!-- Radio Buttons -->
+      <b>Hostel Accommodation Required:</b> &nbsp;&nbsp;
+      <input type="radio" id="hostel_yes" name="hostel" value="yes" required> <label for="hostel_yes">Yes (On-Campus)</label> &nbsp;&nbsp;&nbsp;
+      <input type="radio" id="hostel_no" name="hostel" value="no"> <label for="hostel_no">No (Day Scholar)</label>
+    </fieldset>
+
+    <br>
+
+    <!-- Section 2: Academic Eligibility & Contact -->
+    <fieldset>
+      <legend><b>2. Academic Scores &amp; Contact Verification</b></legend>
+
+      <!-- Dropdown List -->
+      <label for="quota"><b>Admission Quota / Category:</b></label><br>
+      <select id="quota" name="quota" required>
+        <option value="">-- Select Admission Quota --</option>
+        <option value="merit">State Merit Scholarship</option>
+        <option value="national">National Entrance Quota</option>
+        <option value="sports">Sports &amp; Cultural Quota</option>
+        <option value="general">General Open Merit</option>
+      </select><br><br>
+
+      <!-- Number with min, max, step -->
+      <label for="cgpa"><b>Previous Semester CGPA (Minimum 6.50, Maximum 10.00):</b></label><br>
+      <input type="number" id="cgpa" name="cgpa" min="6.50" max="10.00" step="0.01" placeholder="e.g., 8.75" required><br><br>
+
+      <!-- Number with min and max -->
+      <label for="attendance"><b>Current Class Attendance Percentage (75% – 100%):</b></label><br>
+      <input type="number" id="attendance" name="attendance" min="75" max="100" placeholder="Enter attendance % (minimum 75)" required><br><br>
+
+      <!-- Checkboxes -->
+      <b>Documents Attached for Verification:</b> &nbsp;&nbsp;
+      <input type="checkbox" id="doc1" name="docs" value="marksheet" required> <label for="doc1">12th Marksheet</label> &nbsp;&nbsp;
+      <input type="checkbox" id="doc2" name="docs" value="idproof"> <label for="doc2">Aadhaar / College ID</label> &nbsp;&nbsp;
+      <input type="checkbox" id="doc3" name="docs" value="income"> <label for="doc3">Income Certificate</label><br><br>
+
+      <!-- Email validation -->
+      <label for="alt_email"><b>Alternate Personal Email ID:</b></label><br>
+      <input type="email" id="alt_email" name="alt_email" size="95" maxlength="50" placeholder="yourname@gmail.com" required><br><br>
+
+      <!-- URL validation -->
+      <label for="portfolio"><b>GitHub / Academic Portfolio URL (Optional):</b></label><br>
+      <input type="url" id="portfolio" name="portfolio" size="95" placeholder="https://github.com/username"><br><br>
+
+      <!-- Textarea with minlength & maxlength -->
+      <label for="statement"><b>Statement of Purpose / Remarks (20–200 characters):</b></label><br>
+      <textarea id="statement" name="statement" rows="3" cols="90" minlength="20" maxlength="200" placeholder="Briefly explain your academic achievements or scholarship need (min 20 chars)" required></textarea>
+    </fieldset>
+
+    <br>
+
+    <!-- Section 3: Undertaking & Signature -->
+    <fieldset>
+      <legend><b>3. Student Undertaking</b></legend>
+      <input type="checkbox" id="undertaking" name="undertaking" required>
+      <label for="undertaking">I certify that my attendance and CGPA meet the university examination and scholarship eligibility norms.</label>
+      <br><br>
+      <b>Submission Date:</b> _______________________ &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;
+      <b>Applicant Signature:</b> ___________________
+    </fieldset>
+
+    <br>
+
+    <!-- Buttons -->
+    <div align="center">
+      <button type="submit">Verify &amp; Submit Application</button>
+      &nbsp;&nbsp;&nbsp;&nbsp;
+      <button type="reset">Clear All Entries</button>
+    </div>
+
+  </form>
+
+</body>
+</html>
