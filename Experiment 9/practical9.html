@@ -1,0 +1,129 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>College Student Portal</title>
+</head>
+<body bgcolor="MintCream">
+  <header align="center">
+    <h1>COLLEGE STUDENT ACADEMIC PORTAL</h1>
+    <p><b>Welcome, Student</b> | Academic Session 2026–2027</p>
+  </header>
+
+  <hr size="2" color="#000000">
+  <nav align="center" aria-label="Main Portal Navigation">
+    <b>Navigation:</b> &nbsp;&nbsp;
+    <a href="#dashboard">[ Dashboard Overview ]</a> &nbsp;&nbsp;|&nbsp;&nbsp;
+    <a href="#courses">[ Enrolled Courses ]</a> &nbsp;&nbsp;|&nbsp;&nbsp;
+    <a href="#services">[ Quick Student Services ]</a> &nbsp;&nbsp;|&nbsp;&nbsp;
+  </nav>
+
+  <hr size="2" color="#000000">
+  <fieldset>
+    <legend><b>System Notice &amp; Academic Alert</b></legend>
+    <p>
+      <b>[INFO]</b> End-semester examination registration is open until <b>December 15, 2026</b>.
+      Students must maintain a minimum of <b>75% attendance</b> to download their admit card.
+    </p>
+  </fieldset>
+  <br>
+
+  <main>
+    <section id="dashboard">
+      <fieldset>
+        <legend><b>1. Academic Dashboard Summary</b></legend>
+        <ul>
+          <li><b>Current CGPA:</b> 8.64 / 10.00</li>
+          <li><b>Overall Attendance:</b> 86.5% (Eligible for Exams)</li>
+          <li><b>Current Semester:</b> 5th Semester (B.Tech CSE)</li>
+          <li><b>Fee &amp; Registration Status:</b> Verified &amp; Active</li>
+        </ul>
+      </fieldset>
+    </section>
+    <br>
+    <section id="courses">
+      <fieldset>
+        <legend><b>2. Enrolled Courses &amp; Schedule</b></legend>
+        <table width="100%" border="1" cellpadding="6" cellspacing="0">
+          <thead>
+            <tr>
+              <th align="left">Course Code</th>
+              <th align="left">Subject Title</th>
+              <th align="left">Faculty Instructor</th>
+              <th align="left">Attendance</th>
+              <th align="left">Status</th>
+            </tr>
+          </thead>
+          <tbody>
+            <tr>
+              <td>CS-301</td>
+              <td>Introduction to Web Technologies</td>
+              <td>Prof. Kamal Dhanda</td>
+              <td>90%</td>
+              <td><b>Active</b></td>
+            </tr>
+            <tr>
+              <td>CS-302</td>
+              <td>Fundamental of Computer Science</td>
+              <td>Dr.Arjun Puri</td>
+              <td>85%</td>
+              <td><b>Active</b></td>
+            </tr>
+            <tr>
+              <td>CS-303</td>
+              <td>Linear Algebra and Calculus</td>
+              <td>Prof. Swati</td>
+              <td>84%</td>
+              <td><b>Active</b></td>
+            </tr>
+          </tbody>
+        </table>
+      </fieldset>
+    </section>
+    <br>
+
+    <section id="services">
+      <fieldset>
+        <legend><b>3. Quick Student Services</b></legend>
+        <p>Select an action below to view or download your official academic records:</p>
+        <button type="button">Download Admit Card</button> &nbsp;&nbsp;
+        <button type="button">View Semester Grade Card</button> &nbsp;&nbsp;
+        <button type="button">Download Class Timetable</button> &nbsp;&nbsp;
+      </fieldset>
+    </section>
+
+    <br>
+
+    <section id="feedback">
+      <fieldset>
+        <legend><b>4. Student Feedback &amp; Academic Support Form</b></legend>
+
+        <form action="#feedback" method="POST">
+          <label for="studentName"><b>Student Full Name:</b></label><br>
+          <input type="text" id="studentName" name="studentName" size="95" placeholder="Enter your full name" required><br><br>
+
+          <label for="studentEmail"><b>College Email Address:</b></label><br>
+          <input type="email" id="studentEmail" name="studentEmail" size="95" placeholder="student@college.edu.in" required><br><br>
+
+          <label for="category"><b>Support / Feedback Category:</b></label><br>
+          <select id="category" name="category" required>
+            <option value="">-- Select a Category --</option>
+            <option value="attendance">Attendance Record Correction</option>
+            <option value="exam">Examination &amp; Admit Card Query</option>
+            <option value="portal">Portal Technical Support</option>
+            <option value="suggestion">General Portal Feedback</option>
+          </select><br><br>
+
+          <label for="message"><b>Detailed Description:</b></label><br>
+          <textarea id="message" name="message" rows="3" cols="90" placeholder="Write your query or feedback clearly..." required></textarea><br><br>
+
+          <button type="submit"><b>Submit Feedback</b></button>
+          &nbsp;&nbsp;&nbsp;
+          <button type="reset">Clear Form</button>
+        </form>
+      </fieldset>
+    </section>
+
+  </main>
+</body>
+</html>
