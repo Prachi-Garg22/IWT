@@ -1,0 +1,90 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Product Cards</title>
+    <style>
+        body {
+            background-color: lightgray;
+            font-family: Arial;
+        }
+        .container {
+            display: flex;
+            flex-wrap: wrap;
+            gap: 20px;
+            width: 628px;  
+        }
+        .card {
+            width: 260px; 
+            height: 400px; 
+            background-color: white;
+            border: 2px solid black;
+            padding: 20px;
+            text-align: center;
+        }
+        img {
+            width: 170px;
+            height: 150px;
+        }
+        h2 {
+            color: blue;
+        }
+        p {
+            color: black;
+            font-size: 14px;
+        }
+        .price {
+            color: green;
+            font-size: 22px;
+        }
+        button {
+            background-color: blue;
+            color: white;
+            padding: 10px;
+        }
+        h1 {
+            color:black;
+            text-align: center;
+        }
+    </style>
+</head>
+<body>
+    <h1>Featured Products</h1>
+    <div class="container">
+       
+        <div class="card">
+            <img src="smart watch.jpg" alt="Smart Watch">
+            <h2>Smart Watch</h2>
+            <p>A stylish smart watch with modern features and design.</p>
+            <h3 class="price">Price: ₹1999</h3>
+            <button>Buy Now</button>
+        </div>
+
+       
+        <div class="card">
+            <img src="wireless earbud.jpeg" alt="Wireless Earbuds">
+            <h2>Wireless Earbuds</h2>
+            <p>Crystal clear sound with long battery life and deep bass.</p>
+            <h3 class="price">Price: ₹1499</h3>
+            <button>Buy Now</button>
+        </div>
+
+       
+        <div class="card">
+            <img src="speaker.jpeg" alt="Bluetooth Speaker">
+            <h2>Bluetooth Speaker</h2>
+            <p>Portable waterproof speaker with powerful 360-degree sound.</p>
+            <h3 class="price">Price: ₹2499</h3>
+            <button>Buy Now</button>
+        </div>
+
+       
+        <div class="card">
+            <img src="fitness band.jpeg" alt="Fitness Band">
+            <h2>Fitness Band</h2>
+            <p>Track your daily steps, heart rate, and sleep quality seamlessly.</p>
+            <h3 class="price">Price: ₹999</h3>
+            <button>Buy Now</button>
+        </div>
+    </div>
+</body>
+</html>
