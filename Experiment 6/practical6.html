@@ -1,0 +1,114 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>College Online Registration Portal</title>
+</head>
+<body bgcolor="#F4F6F8">
+
+  <header align="center">
+    <h2>COLLEGE ONLINE STUDENT REGISTRATION PORTAL</h2>
+    <p><b>Academic Session 2026–2027</b> | <i>Fill in all details carefully.</i></p>
+  </header>
+
+  <hr size="2" color="#000000">
+
+  <form>
+    <!-- Section 1: Personal & Account Details -->
+    <fieldset>
+      <legend><b>1. Student Account &amp; Personal Details</b></legend>
+      <!-- Text Fields -->
+      <label for="fullname"><b>Full Name:</b></label><br>
+      <input type="text" id="fullname" name="fullname" size="95" placeholder="Enter your full name" required><br><br>
+
+      <label for="fathername"><b>Father's / Guardian's Name:</b></label><br>
+      <input type="text" id="fathername" name="fathername" size="95" placeholder="Enter father's or guardian's full name" required><br><br>
+
+      <label for="dob"><b>Date of Birth:</b></label><br>
+      <input type="date" id="dob" name="dob" required><br><br>
+
+      <label for="rollno"><b>University Roll Number / Username:</b></label><br>
+      <input type="text" id="rollno" name="rollno" size="95" placeholder="Enter your roll number or username" required><br><br>
+
+      <!-- Password Fields -->
+      <label for="password"><b>Create Portal Password:</b></label><br>
+      <input type="password" id="password" name="password" size="95" placeholder="Enter a strong password" required><br><br>
+
+      <label for="cpassword"><b>Confirm Portal Password:</b></label><br>
+      <input type="password" id="cpassword" name="cpassword" size="95" placeholder="Re-enter your password" required><br><br>
+
+      <!-- Radio Buttons -->
+      <b>Gender:</b> &nbsp;&nbsp;
+      <input type="radio" id="male" name="gender" value="male"> <label for="male">Male</label> &nbsp;&nbsp;&nbsp;
+      <input type="radio" id="female" name="gender" value="female"> <label for="female">Female</label> &nbsp;&nbsp;&nbsp;
+      <input type="radio" id="other" name="gender" value="other"> <label for="other">Other</label>
+    </fieldset>
+
+    <br>
+
+    <!-- Section 2: Academic & Contact Details -->
+    <fieldset>
+      <legend><b>2. Academic &amp; Contact Details</b></legend>
+
+      <!-- Dropdown Lists -->
+      <label for="course"><b>Select Course / Program:</b></label><br>
+      <select id="course" name="course" required>
+        <option value="">-- Choose Your Program --</option>
+        <option value="btech">B.Tech (Computer Science &amp; Engineering)</option>
+        <option value="bca">Bachelor of Computer Applications (BCA)</option>
+        <option value="mca">Master of Computer Applications (MCA)</option>
+        <option value="bba">Bachelor of Business Administration (BBA)</option>
+      </select><br><br>
+
+      <label for="semester"><b>Select Semester:</b></label><br>
+      <select id="semester" name="semester" required>
+        <option value="">-- Choose Semester --</option>
+        <option value="1">1st Semester</option>
+        <option value="2">2nd Semester</option>
+        <option value="3">3rd Semester</option>
+        <option value="4">4th Semester</option>
+      </select><br><br>
+
+      <!-- Checkboxes -->
+      <b>Select Core Subjects:</b> &nbsp;&nbsp;
+      <input type="checkbox" id="sub1" name="subjects" value="html"> <label for="sub1">Internet &amp; Web Technologies</label> &nbsp;&nbsp;
+      <input type="checkbox" id="sub2" name="subjects" value="dbms"> <label for="sub2">DBMS</label> &nbsp;&nbsp;
+      <input type="checkbox" id="sub3" name="subjects" value="os"> <label for="sub3">Operating Systems</label><br><br>
+
+      <!-- Text Fields -->
+      <label for="email"><b>College Email ID:</b></label><br>
+      <input type="text" id="email" name="email" size="95" placeholder="student@college.edu.in" required><br><br>
+
+      <label for="mobile"><b>Student Mobile Number:</b></label><br>
+      <input type="text" id="mobile" name="mobile" size="95" maxlength="10" placeholder="Enter 10-digit mobile number" required><br><br>
+
+      <!-- Text Area -->
+      <label for="address"><b>Permanent Residential Address:</b></label><br>
+      <textarea id="address" name="address" rows="4" cols="90" placeholder="Enter your complete address"></textarea>
+    </fieldset>
+
+    <br>
+
+    <!-- Section 3: Declaration & Signature -->
+    <fieldset>
+      <legend><b>3. Declaration &amp; Verification</b></legend>
+      <input type="checkbox" id="declare" name="declare" required>
+      <label for="declare">I confirm that all the information provided above is accurate and belongs to me.</label>
+      <br><br>
+      <b>Date:</b> _______________________ &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;
+      <b>Signature of Student:</b> _______________________
+    </fieldset>
+
+    <br>
+
+    <!-- Buttons -->
+    <div align="center">
+      <button type="submit">Register Student</button>
+      &nbsp;&nbsp;&nbsp;&nbsp;
+      <button type="reset">Clear Form</button>
+    </div>
+
+  </form>
+
+</body>
+</html>
