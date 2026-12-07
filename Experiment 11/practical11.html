@@ -1,0 +1,99 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>CSS Practical - Selectors, Colors & Typography</title>
+    
+    <!-- Linking External CSS -->
+    <link rel="stylesheet" href="style.css">
+
+    <!-- Internal CSS -->
+    <style>
+        /* Element Selector */
+        body {
+            background-color: #eef2f5;
+            font-family: Arial, sans-serif;
+            margin: 0;
+            padding: 15px;
+        }
+
+        /* ID Selector */
+        #main-container {
+            width: 92%;
+            background-color: #ffffff;
+            padding: 20px;
+            border: 2px solid #2c3e50;
+        }
+
+        /* Class Selector */
+        .box {
+            background-color: #f8f9fa;
+            border-left: 5px solid #1a5276;
+            padding: 12px 15px;
+            margin-bottom: 14px;
+        }
+
+        /* Group Selector */
+        h2, h3 {
+            color: #1a5276;
+            margin-top: 0;
+            margin-bottom: 6px;
+            text-transform: uppercase;
+            letter-spacing: 1px;
+            font-size: 17px;
+        }
+    </style>
+</head>
+<body>
+
+    <div id="main-container">
+        
+        <!-- Inline CSS used on the main header banner -->
+        <div style="background-color: #1a5276; color: white; padding: 16px; text-align: center; margin-bottom: 16px;">
+            <h1 style="margin: 0; font-size: 24px; letter-spacing: 2px;">WEB TECHNOLOGY PRACTICAL</h1>
+            <p style="margin: 5px 0 0 0; font-size: 14px; color: white;">CSS Types, Selectors, Colors, Units & Typography</p>
+        </div>
+
+        <!-- Section 1: Types of CSS -->
+        <div class="box">
+            <h2>1. Three Types of CSS</h2>
+            <p>CSS can be added to an HTML webpage in three ways:</p>
+            <ul>
+                <li><strong>Inline CSS:</strong> Written directly inside an HTML tag using the style attribute (used in the top banner).</li>
+                <li><strong>Internal CSS:</strong> Written inside the style tag in the head section (used for page layout and boxes).</li>
+                <li><strong>External CSS:</strong> Written in a separate .css file and connected using the link tag (used for text and colors).</li>
+            </ul>
+        </div>
+
+        <!-- Section 2: CSS Selectors -->
+        <div class="box">
+            <h2>2. CSS Selectors</h2>
+            <p>Selectors are used to choose which HTML elements to style:</p>
+            <ul>
+                <li><strong>Element Selector (body, p):</strong> Selects all HTML tags of that name.</li>
+                <li><strong>ID Selector (#main-container):</strong> Selects one unique element using the # symbol.</li>
+                <li><strong>Class Selector (.box):</strong> Selects multiple elements with the same class using a dot (.).</li>
+                <li><strong>Group Selector (h2, h3):</strong> Gives the same style to multiple tags separated by a comma.</li>
+            </ul>
+        </div>
+
+        <!-- Section 3: Colors & Units -->
+        <div class="box">
+            <h2>3. Colors & Measurement Units</h2>
+            <p>CSS supports different color formats and size units:</p>
+            
+            <div class="color-bar hex-box">HEX Color (#c0392b) with Width in Percentage (95%)</div>
+            <div class="color-bar rgb-box">RGB Color (rgb(39, 174, 96)) with Font Size in Pixels (15px)</div>
+            <div class="color-bar name-box">Color Name (navy) with Padding in EM (1em)</div>
+        </div>
+
+        <!-- Section 4: Typography & Text Styling -->
+        <div class="box" style="margin-bottom: 0;">
+            <h2>4. Typography & Basic Text Styling</h2>
+            <p class="font-georgia"><strong>Font Family (Georgia):</strong> Changes the font style of the text.</p>
+            <p class="bold-italic"><strong>Font Weight & Style:</strong> Makes the text bold and italic.</p>
+            <p class="underlined"><strong>Text Decoration:</strong> Adds an underline below the text.</p>
+            <p class="spaced-text" style="margin-bottom: 0;"><strong>Line Height & Word Spacing:</strong> Increases gap between lines (1.6) and words (4px) so the paragraph looks neat and readable.</p>
+        </div>
+    </div>
+</body>
+</html>
