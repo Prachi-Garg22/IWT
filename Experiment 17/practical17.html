@@ -1,0 +1,267 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>CSS Transforms & Transitions</title>
+  <style>
+    * {
+      box-sizing: border-box;
+      margin: 0;
+      padding: 0;
+      font-family: Arial, sans-serif;
+    }
+
+    body {
+      background: #f4f7f6;
+      color: #222;
+      padding: 18px;
+      display: flex;
+      flex-direction: column;
+      gap: 14px;
+      min-height: 100vh;
+    }
+
+    header, footer {
+      background: #1e293b;
+      color: white;
+      padding: 14px 18px;
+      border-radius: 10px;
+    }
+
+    header {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+    }
+
+    footer {
+      text-align: center;
+      font-size: 13px;
+    }
+
+    /* Badge: Hover Scale + Color Transition */
+    .badge {
+      background: #ef4444;
+      padding: 7px 14px;
+      border-radius: 20px;
+      font-size: 12px;
+      font-weight: bold;
+      cursor: pointer;
+      transition: transform 0.3s ease, background 0.3s ease;
+    }
+
+    .badge:hover {
+      background: #dc2626;
+      transform: scale(1.12);
+    }
+
+    /* 6 Cards Grid */
+    .grid {
+      display: grid;
+      grid-template-columns: repeat(3, 1fr);
+      gap: 14px;
+      flex: 1;
+    }
+
+    .card {
+      background: white;
+      border-radius: 10px;
+      padding: 14px;
+      box-shadow: 0 3px 8px rgba(0, 0, 0, 0.08);
+      display: flex;
+      flex-direction: column;
+      justify-content: space-between;
+      transition: transform 0.3s ease, box-shadow 0.3s ease;
+    }
+
+    .card:hover {
+      transform: translateY(-6px);
+      box-shadow: 0 10px 18px rgba(0, 0, 0, 0.15);
+    }
+
+    .img-box {
+      height: 115px;
+      border-radius: 8px;
+      overflow: hidden;
+      margin-bottom: 10px;
+    }
+
+    .img-box img {
+      width: 100%;
+      height: 100%;
+      object-fit: cover;
+      transition: transform 0.4s ease, filter 0.4s ease;
+    }
+
+    .card:hover .zoom   { transform: scale(1.15); }
+    .card:hover .rotate { transform: scale(1.12) rotate(4deg); }
+    .card:hover .skew   { transform: skewX(-6deg) scale(1.08); }
+    .card:hover .gray   { transform: scale(1.08); filter: grayscale(100%); }
+
+    .card h3 {
+      font-size: 16px;
+      margin-bottom: 6px;
+    }
+
+    .card p {
+      font-size: 13px;
+      color: #475569;
+      margin-bottom: 12px;
+      line-height: 1.4;
+    }
+
+    .btn {
+      background: #2563eb;
+      color: white;
+      border: none;
+      padding: 9px 12px;
+      border-radius: 6px;
+      cursor: pointer;
+      font-weight: bold;
+      transition: background 0.3s ease, transform 0.2s ease;
+    }
+
+    .btn:hover       { background: #1d4ed8; transform: scale(1.04); }
+    .btn:active      { transform: scale(0.95); }
+    .btn.skew:hover  { background: #0d9488; transform: skewX(-10deg); }
+    .btn.slide:hover { background: #7c3aed; transform: translateX(6px); }
+
+    /* Bottom Interactive Bar (No @keyframes) */
+    .info-bar {
+      background: white;
+      padding: 14px 18px;
+      border-radius: 10px;
+      box-shadow: 0 3px 8px rgba(0, 0, 0, 0.08);
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      gap: 12px;
+    }
+
+    .pill {
+      color: white;
+      padding: 8px 16px;
+      border-radius: 6px;
+      font-size: 13px;
+      font-weight: bold;
+      cursor: pointer;
+      transition: transform 0.3s ease, background 0.3s ease;
+    }
+
+    .pill.lift {
+      background: #f59e0b;
+    }
+    .pill.lift:hover {
+      transform: translateY(-6px);
+      background: #d97706;
+    }
+
+    .pill.move {
+      background: #10b981;
+    }
+    .pill.move:hover {
+      transform: translateX(12px);
+      background: #059669;
+    }
+
+    .pill.spin-hover {
+      background: #2563eb;
+    }
+    .pill.spin-hover:hover {
+      transform: rotate(15deg) scale(1.05);
+      background: #1d4ed8;
+    }
+
+    @media print {
+      @page { size: A4 portrait; margin: 8mm; }
+      body {
+        height: 100vh;
+        padding: 0;
+        gap: 12px;
+        -webkit-print-color-adjust: exact;
+        print-color-adjust: exact;
+      }
+      .img-box { height: 110px; }
+    }
+  </style>
+</head>
+<body>
+
+  <header>
+    <div>
+      <h1>CSS Motion &amp; UI Showcase</h1>
+      <p style="font-size:13px; color:#cbd5e1;">Transforms &amp; Transitions (Without @keyframes)</p>
+    </div>
+    <div class="badge">HOVER ME</div>
+  </header>
+
+  <section class="grid">
+    <div class="card">
+      <div>
+        <div class="img-box"><img class="zoom" src="https://picsum.photos/id/1015/400/250" alt="Mountain"></div>
+        <h3>1. Scale Transform</h3>
+        <p>Uses <b>scale(1.15)</b> on image hover and <b>translateY(-6px)</b> on card hover.</p>
+      </div>
+      <button class="btn">Hover Me (Scale)</button>
+    </div>
+
+    <div class="card">
+      <div>
+        <div class="img-box"><img class="rotate" src="https://picsum.photos/id/1018/400/250" alt="Nature"></div>
+        <h3>2. Rotate Transform</h3>
+        <p>Combines <b>rotate(4deg)</b> and <b>scale()</b> smoothly using <b>transition</b>.</p>
+      </div>
+      <button class="btn">Click Me (Active)</button>
+    </div>
+
+    <div class="card">
+      <div>
+        <div class="img-box"><img class="skew" src="https://picsum.photos/id/1039/400/250" alt="Waterfall"></div>
+        <h3>3. Skew Transform</h3>
+        <p>Tilts horizontally with <b>skewX(-6deg)</b> without changing layout flow.</p>
+      </div>
+      <button class="btn skew">Hover Skew Button</button>
+    </div>
+
+    <div class="card">
+      <div>
+        <div class="img-box"><img class="gray" src="https://picsum.photos/id/1043/400/250" alt="Forest"></div>
+        <h3>4. Smooth Transitions</h3>
+        <p>Gradually changes <b>background</b>, <b>transform</b>, and <b>filter</b> on hover.</p>
+      </div>
+      <button class="btn slide">Slide Button &rarr;</button>
+    </div>
+
+    <div class="card">
+      <div>
+        <div class="img-box"><img class="zoom" src="https://picsum.photos/id/1050/400/250" alt="Coast"></div>
+        <h3>5. Translate Transform</h3>
+        <p>Moves elements along X and Y axes using <b>translateX()</b> and <b>translateY()</b>.</p>
+      </div>
+      <button class="btn">Translate Demo</button>
+    </div>
+
+    <div class="card">
+      <div>
+        <div class="img-box"><img class="rotate" src="https://picsum.photos/id/1069/400/250" alt="Jellyfish"></div>
+        <h3>6. Active State</h3>
+        <p>Uses <b>:active</b> pseudo-class to shrink the button slightly when clicked.</p>
+      </div>
+      <button class="btn">Click &amp; Hold</button>
+    </div>
+  </section>
+
+  <section class="info-bar">
+    <div>
+      <h3 style="font-size:15px;">Interactive Hover Elements</h3>
+      <p style="font-size:12px; color:#555;">Controlled by :hover + transition + transform</p>
+    </div>
+    <div class="pill lift">Lift (translateY)</div>
+    <div class="pill move">Move (translateX)</div>
+    <div class="pill spin-hover">Tilt &amp; Scale</div>
+  </section>
+
+  <footer>Web Development Lab Assignment &bull; Pure HTML5 &amp; CSS3</footer>
+
+</body>
+</html>
