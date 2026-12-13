@@ -1,0 +1,199 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>TechFest 2026 - College Event</title>
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+            font-family: Arial, sans-serif;
+        }
+
+        body {
+            background: #f4f7f6;
+            padding: 20px;
+            color: #222;
+        }
+
+        .container {
+            max-width: 900px;
+            margin: auto;
+            background: #fff;
+            padding: 20px;
+            border-radius: 8px;
+        }
+
+        header, th {
+            background: #1e3a8a;
+            color: #fff;
+        }
+
+        header {
+            text-align: center;
+            padding: 18px;
+            border-radius: 6px;
+        }
+
+        header, img, .cards, table, .opt-box, .media {
+            margin-bottom: 16px;
+        }
+
+        img {
+            width: 100%;
+            height: 200px;
+            object-fit: cover;
+            border-radius: 6px;
+            display: block;
+        }
+
+        .cards {
+            display: flex;
+            flex-wrap: wrap;
+            gap: 12px;
+        }
+
+        .card {
+            flex: 1 1 250px;
+            border: 1px solid #cbd5e1;
+            padding: 12px;
+            border-radius: 6px;
+            background: #f8fafc;
+        }
+
+        .card h3, .opt-box h3 {
+            color: #1e3a8a;
+            margin-bottom: 6px;
+        }
+
+        table {
+            width: 100%;
+            border-collapse: collapse;
+        }
+
+        th, td {
+            border: 1px solid #cbd5e1;
+            padding: 8px;
+            text-align: left;
+        }
+
+        .opt-box {
+            background: #eff6ff;
+            border-left: 4px solid #1e3a8a;
+            padding: 12px;
+        }
+
+        .opt-box ul {
+            margin-left: 18px;
+        }
+
+        .media, footer {
+            text-align: center;
+        }
+
+        footer {
+            font-size: 14px;
+            color: #555;
+            border-top: 1px solid #ddd;
+            padding-top: 8px;
+        }
+
+        @media print {
+            @page { size: A4; margin: 8mm; }
+
+            body {
+                background: #fff;
+                padding: 0;
+                -webkit-print-color-adjust: exact;
+                print-color-adjust: exact;
+            }
+
+            .container {
+                max-width: 100%;
+                height: 280mm;
+                border: 2px solid #1e3a8a;
+                display: flex;
+                flex-direction: column;
+                justify-content: space-between;
+            }
+
+            .cards { flex-wrap: nowrap; }
+            .media { display: none; }
+        }
+    </style>
+</head>
+<body>
+
+    <div class="container">
+        <header>
+            <h1>ANNUAL TECHFEST 2026</h1>
+            <p>Department of Computer Science &amp; Engineering | 25th March 2026</p>
+        </header>
+
+        <img src="https://images.unsplash.com/photo-1540575467063-178a50c2df87?auto=format&fit=crop&w=900&q=75" 
+             alt="TechFest Auditorium" width="900" height="200" loading="lazy">
+
+        <div class="cards">
+            <div class="card">
+                <h3>1. Hackathon</h3>
+                <p>24-hour coding challenge to build real-world web and AI solutions.</p>
+            </div>
+            <div class="card">
+                <h3>2. RoboWars</h3>
+                <p>Design and battle remote-controlled robots in our central arena.</p>
+            </div>
+            <div class="card">
+                <h3>3. UI/UX Design</h3>
+                <p>Create fast, responsive, and accessible website prototypes in 3 hours.</p>
+            </div>
+        </div>
+
+        <table>
+            <tr>
+                <th>Time</th>
+                <th>Event Name</th>
+                <th>Venue</th>
+                <th>Coordinator</th>
+            </tr>
+            <tr>
+                <td>09:30 AM</td>
+                <td>Inauguration &amp; Keynote</td>
+                <td>Main Auditorium</td>
+                <td>Dr. R. Sharma</td>
+            </tr>
+            <tr>
+                <td>11:00 AM</td>
+                <td>Hackathon &amp; UI/UX Kickoff</td>
+                <td>Computer Lab 1 &amp; 2</td>
+                <td>Prof. A. Verma</td>
+            </tr>
+            <tr>
+                <td>02:30 PM</td>
+                <td>RoboWars &amp; Prize Distribution</td>
+                <td>Central Courtyard</td>
+                <td>Prof. S. Kaur</td>
+            </tr>
+        </table>
+
+        <div class="opt-box">
+            <h3>Optimization &amp; Compatibility Applied:</h3>
+            <ul>
+                <li><strong>Images:</strong> Compressed URL (<code>q=75</code>), explicit <code>width</code>/<code>height</code>, and <code>loading="lazy"</code>.</li>
+                <li><strong>CSS:</strong> Minified/grouped selectors in internal CSS to reduce HTTP requests.</li>
+                <li><strong>Media:</strong> Used <code>preload="none"</code> on audio so it doesn't delay page load.</li>
+                <li><strong>Compatibility:</strong> Used <code>box-sizing: border-box</code> and Flexbox for all screen sizes.</li>
+            </ul>
+        </div>
+
+        <div class="media">
+            <p><strong>Event Anthem:</strong></p>
+            <audio controls preload="none">
+                <source src="tone-test.mp3" type="audio/mpeg">
+                Your browser does not support audio.
+            </audio>
+        </div>
+
+        <footer>
+            <p>Contact: techfest@college.edu | Venue: Main Campus Block A</p
