@@ -1,0 +1,93 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <title>Practical 16: Pseudo-Classes &amp; Pseudo-Elements</title>
+  <style>
+
+    body {
+      font-family: Arial, sans-serif;
+      color: #1f2937;
+      font-size: 16px;
+      background: #e2e8f0; 
+    }
+    .page {
+      width: 210mm;
+      height: 297mm;
+      margin: 20px auto;
+      padding: 12mm;
+      background: #f0f6ff;
+      display: flex;
+      flex-direction: column;
+      justify-content: space-between;
+    }
+
+    header { background: #1e3a8a; color: #fff; padding: 18px 20px; }
+    h1 { font-size: 24px; }
+    h2 { color: #1e3a8a; font-size: 19px; margin-bottom: 12px; }
+    section { background: #fff; border: 1.5px solid #93c5fd; padding: 18px 20px; }
+    li { padding: 10px 8px; border-bottom: 1px solid #dbeafe; }
+    input { padding: 10px; width: 65%; border: 1.5px solid #94a3b8; font-size: 15px; }
+    button { padding: 10px 20px; background: #2563eb; color: #fff; border: none; font-size: 15px; }
+    footer { background: #1e3a8a; color: #fff; padding: 14px 20px; text-align: center; }
+
+    h1::after { content: " — Practical 16"; font-size: 17px; color: #93c5fd; }
+    h2::before { content: "◆ "; color: #2563eb; }
+    li::before { content: "➔ "; color: #2563eb; }
+    .note { background: #dbeafe; border-left: 5px solid #1e3a8a; padding: 16px; font-size: 16px; }
+    .note::before { content: "“"; font-size: 22px; font-weight: bold; color: #1e3a8a; }
+    .note::after { content: "”"; font-size: 22px; font-weight: bold; color: #1e3a8a; }
+
+    li:first-child { font-weight: bold; color: #1d4ed8; }
+    li:last-child { border-bottom: none; }
+    li:hover { background: #eff6ff; cursor: pointer; }
+    button:hover { background: #1d4ed8; cursor: pointer; }
+    input:focus { outline: 2px solid #2563eb; }
+    input:valid { border: 2px solid #16a34a; }
+
+    @page { size: A4; margin: 0; }
+  </style>
+</head>
+<body>
+  <div class="page">
+    <header>
+      <h1>CSS Pseudo-Classes &amp; Pseudo-Elements</h1>
+    </header>
+
+    <section>
+      <h2>Pseudo-Classes (Element States)</h2>
+      <ul>
+        <li>:first-child — Highlights the first list item in blue</li>
+        <li>:last-child — Removes border from the last list item</li>
+        <li>:hover — Highlights row or button when mouse hovers over it</li>
+        <li>:focus — Adds blue outline when the input box is clicked</li>
+        <li>:valid — Turns input border green once text is entered</li>
+      </ul>
+    </section>
+
+    <section>
+      <h2>Pseudo-Elements (Virtual Inserted Content)</h2>
+      <ul>
+        <li>h1::after — Appends "— Practical 16" after the main heading</li>
+        <li>h2::before — Inserts a blue diamond symbol before subheadings</li>
+        <li>li::before — Inserts a blue arrow before every list item</li>
+        <li>.note::before &amp; ::after — Wraps the note in quotation marks</li>
+      </ul>
+    </section>
+
+    <section>
+      <h2>Interactive Form Demo</h2>
+      <input type="text" placeholder="enter your Name here..." required />
+      <button type="button">Submit</button>
+    </section>
+
+    <p class="note">
+      Pseudo-elements insert decorative or functional content without modifying the HTML code
+    </p>
+
+    <footer>
+      Subject: Internet &amp; Web Technologies | CSS Pseudo-Classes &amp; Pseudo-Elements
+    </footer>
+  </div>
+</body>
+</html>
