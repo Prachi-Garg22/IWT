@@ -1,0 +1,205 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Bootstrap Grid & Utility Layout</title>
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
+  <style>
+    @page {
+      size: A4 portrait;
+      margin: 0;
+    }
+
+    body {
+      margin: 0;
+      padding: 0;
+      min-height: 100vh;
+      display: flex;
+      flex-direction: column;
+    }
+
+    .page-wrapper {
+      flex: 1;
+      display: flex;
+      flex-direction: column;
+      justify-content: space-between;
+    }
+
+    @media print {
+      html, body {
+        width: 210mm;
+        height: 297mm;
+        margin: 0;
+        padding: 0;
+        -webkit-print-color-adjust: exact;
+        print-color-adjust: exact;
+      }
+
+      .page-wrapper {
+        width: 100%;
+        height: 100vh;
+        max-width: 100% !important;
+      }
+    }
+  </style>
+</head>
+<body class="bg-white">
+
+  <div class="container-fluid page-wrapper p-4">
+
+    <header class="bg-primary text-white p-3 rounded mb-3 d-flex justify-content-between align-items-center">
+      <div>
+        <h1 class="h3 mb-1 fw-bold">TechNova Solutions</h1>
+        <p class="mb-0 small">Bootstrap 5 Grid System & Utility Classes Demo</p>
+      </div>
+      <div class="text-end">
+        <span class="badge bg-light text-primary fs-6 px-3 py-2 d-block mb-1">Web Technologies Lab</span>
+        <span class="small">Responsive 12-Column Layout</span>
+      </div>
+    </header>
+
+    <section class="bg-light border rounded p-3 text-center mb-3">
+      <h2 class="h4 fw-bold text-dark mb-1">Responsive Web Design Made Simple</h2>
+      <p class="text-muted small mb-2">
+        Built using Bootstrap's 12-column grid system, flexbox utilities, spacing helpers, tables, badges, and color classes.
+      </p>
+      <div class="d-flex justify-content-center gap-2">
+        <button class="btn btn-primary btn-sm px-3">Grid System</button>
+        <button class="btn btn-outline-secondary btn-sm px-3">Utility Classes</button>
+      </div>
+    </section>
+
+    <section class="mb-3">
+      <h3 class="h6 fw-bold border-bottom pb-2 mb-2 text-primary text-uppercase">Core Grid Architecture (3 Equal Columns)</h3>
+      <div class="row g-3">
+        <div class="col-4">
+          <div class="border rounded p-3 h-100 bg-white shadow-sm">
+            <h4 class="h6 fw-bold text-success">1. Containers</h4>
+            <p class="small text-secondary mb-0">
+              Containers pad and center content horizontally. Use <code>.container</code> for fixed width or <code>.container-fluid</code> for 100% full width.
+            </p>
+          </div>
+        </div>
+        <div class="col-4">
+          <div class="border rounded p-3 h-100 bg-white shadow-sm">
+            <h4 class="h6 fw-bold text-info">2. Rows & Columns</h4>
+            <p class="small text-secondary mb-0">
+              Bootstrap divides every row into <strong>12 equal columns</strong>. Three <code>.col-4</code> blocks sit side-by-side (4 + 4 + 4 = 12).
+            </p>
+          </div>
+        </div>
+        <div class="col-4">
+          <div class="border rounded p-3 h-100 bg-white shadow-sm">
+            <h4 class="h6 fw-bold text-warning">3. Gutters</h4>
+            <p class="small text-secondary mb-0">
+              Gutters are the gaps between columns, controlled easily using spacing utility classes like <code>.g-2</code>, <code>.g-3</code>, or <code>.g-4</code>.
+            </p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="row g-3 mb-3 flex-grow-1">
+      <div class="col-8 d-flex flex-column">
+        <div class="border rounded p-3 bg-light h-100 d-flex flex-column justify-content-between">
+          <div>
+            <h3 class="h5 fw-bold text-dark mb-2">Main Content Area (<code>.col-8</code>)</h3>
+            <p class="small text-secondary mb-2">
+              Utility classes apply CSS properties directly in HTML without writing custom rules. Below are the core categories used in this page:
+            </p>
+            <table class="table table-bordered table-sm bg-white small mb-3">
+              <thead class="table-primary">
+                <tr>
+                  <th>Category</th>
+                  <th>Bootstrap Classes</th>
+                  <th>CSS Property Applied</th>
+                </tr>
+              </thead>
+              <tbody>
+                <tr>
+                  <td class="fw-bold">Spacing</td>
+                  <td><code>p-3</code>, <code>p-4</code>, <code>mb-3</code></td>
+                  <td>Sets padding and bottom margin</td>
+                </tr>
+                <tr>
+                  <td class="fw-bold">Flexbox</td>
+                  <td><code>d-flex</code>, <code>justify-content-between</code></td>
+                  <td>Aligns items horizontally &amp; vertically</td>
+                </tr>
+                <tr>
+                  <td class="fw-bold">Colors</td>
+                  <td><code>bg-primary</code>, <code>text-white</code>, <code>bg-dark</code></td>
+                  <td>Applies theme background &amp; text colors</td>
+                </tr>
+                <tr>
+                  <td class="fw-bold">Borders</td>
+                  <td><code>border</code>, <code>rounded</code>, <code>shadow-sm</code></td>
+                  <td>Adds borders, corner radius &amp; shadow</td>
+                </tr>
+                <tr>
+                  <td class="fw-bold">Typography</td>
+                  <td><code>fw-bold</code>, <code>text-center</code>, <code>small</code></td>
+                  <td>Controls font weight, alignment &amp; size</td>
+                </tr>
+              </tbody>
+            </table>
+          </div>
+          <div class="alert alert-primary py-2 px-3 mb-0 small">
+            <strong>Grid Rule:</strong> <code>.col-8</code> (66.6% width) + <code>.col-4</code> (33.3% width) = 12 Columns (100% row width).
+          </div>
+        </div>
+      </div>
+
+      <div class="col-4 d-flex flex-column">
+        <div class="border border-primary rounded p-3 bg-white h-100 d-flex flex-column justify-content-between">
+          <div>
+            <h3 class="h5 fw-bold text-primary mb-2">Sidebar (<code>.col-4</code>)</h3>
+            <p class="small text-muted mb-2">Breakpoints &amp; Column Widths:</p>
+            <ul class="list-group list-group-flush small mb-3 border rounded">
+              <li class="list-group-item d-flex justify-content-between align-items-center py-1 px-2">
+                <span>Extra Small (xs)</span>
+                <span class="badge bg-primary">&lt;576px</span>
+              </li>
+              <li class="list-group-item d-flex justify-content-between align-items-center py-1 px-2">
+                <span>Small (sm)</span>
+                <span class="badge bg-primary">&ge;576px</span>
+              </li>
+              <li class="list-group-item d-flex justify-content-between align-items-center py-1 px-2">
+                <span>Medium (md)</span>
+                <span class="badge bg-primary">&ge;768px</span>
+              </li>
+              <li class="list-group-item d-flex justify-content-between align-items-center py-1 px-2">
+                <span>Large (lg)</span>
+                <span class="badge bg-primary">&ge;992px</span>
+              </li>
+            </ul>
+            <p class="small text-muted mb-1">Active Utilities:</p>
+            <div class="d-flex flex-wrap gap-1 mb-2">
+              <span class="badge bg-secondary">d-flex</span>
+              <span class="badge bg-secondary">flex-column</span>
+              <span class="badge bg-secondary">flex-grow-1</span>
+              <span class="badge bg-secondary">p-3</span>
+              <span class="badge bg-secondary">g-3</span>
+              <span class="badge bg-secondary">rounded</span>
+              <span class="badge bg-secondary">shadow-sm</span>
+              <span class="badge bg-secondary">fw-bold</span>
+            </div>
+          </div>
+          <div class="bg-light p-2 rounded border text-center">
+            <span class="small fw-bold text-dark d-block">Grid Total: 12 Columns</span>
+            <span class="small text-muted">8 Cols + 4 Cols = 100% Width</span>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <footer class="bg-dark text-white p-3 rounded d-flex justify-content-between align-items-center small">
+      <span>&copy; 2026 Web Technologies Practical</span>
+      <span>Bootstrap 5 Grid System &amp; Utility Classes</span>
+    </footer>
+
+  </div>
+
+</body>
+</html>
