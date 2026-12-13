@@ -1,0 +1,202 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Website Maintenance Report</title>
+  <style>
+    * {
+      box-sizing: border-box;
+      margin: 0;
+      padding: 0;
+      font-family: Arial, sans-serif;
+    }
+
+    body {
+      background: #e2e8f0;
+      display: flex;
+      justify-content: center;
+      padding: 20px;
+    }
+
+    .a4-page {
+      width: 210mm;
+      height: 297mm;
+      background: #fff;
+      padding: 12mm;
+      display: flex;
+      flex-direction: column;
+      gap: 10px;
+    }
+
+    header {
+      background: #1e3a8a;
+      color: #fff;
+      padding: 14px;
+      text-align: center;
+    }
+
+    section {
+      flex: 1;
+      border: 1px solid #cbd5e1;
+      border-left: 4px solid #2563eb;
+      padding: 12px;
+      display: flex;
+      flex-direction: column;
+      justify-content: space-between;
+    }
+
+    h1 { font-size: 20px; }
+    h2 { font-size: 16px; color: #1e3a8a; }
+    p  { font-size: 13px; color: #334155; }
+
+    table {
+      width: 100%;
+      border-collapse: collapse;
+      font-size: 12.5px;
+    }
+
+    th, td {
+      border: 1px solid #cbd5e1;
+      padding: 7px 10px;
+      text-align: left;
+    }
+
+    th {
+      background: #eff6ff;
+      color: #1e3a8a;
+    }
+
+    footer {
+      text-align: center;
+      font-size: 12px;
+      padding: 8px;
+      background: #f1f5f9;
+      border: 1px solid #cbd5e1;
+    }
+
+    @media screen and (max-width: 768px) {
+      body { padding: 10px; }
+      .a4-page { width: 100%; height: auto; }
+    }
+
+    @page {
+      size: A4 portrait;
+      margin: 0;
+    }
+
+    @media print {
+      body {
+        background: none;
+        padding: 0;
+        print-color-adjust: exact;
+      }
+    }
+  </style>
+</head>
+<body>
+
+  <main class="a4-page">
+    <header>
+      <h1>Deployed Website Maintenance &amp; Audit Report</h1>
+      <p>Content Updates | Broken Link Repair | W3C Validation | Accessibility &amp; Responsiveness</p>
+    </header>
+
+    <section>
+      <h2>1. Updating Webpage Content</h2>
+      <p>Outdated text, old copyright dates, and deprecated announcements on the deployed site were updated using semantic HTML5 tags so users and search engines read fresh, accurate data.</p>
+      <table>
+        <tr>
+          <th>Element</th>
+          <th>Before Maintenance</th>
+          <th>After Maintenance</th>
+        </tr>
+        <tr>
+          <td>Announcement Banner</td>
+          <td>"Admissions Open 2024–25"</td>
+          <td>"Admissions Open 2026–27 (Apply Online)"</td>
+        </tr>
+        <tr>
+          <td>Footer Copyright</td>
+          <td>&copy; 2024 Campus Portal</td>
+          <td>&copy; 2026 Campus Portal | Updated Dec 2026</td>
+        </tr>
+      </table>
+    </section>
+
+    <section>
+      <h2>2. Checking &amp; Correcting Broken Links (HTTP 404)</h2>
+      <p>All internal and external anchor tags (&lt;a href="..."&gt;) were audited using browser DevTools Network tab to eliminate dead 404 links and missing local file paths.</p>
+      <table>
+        <tr>
+          <th>Link Location</th>
+          <th>Broken URL Found</th>
+          <th>Corrected Working URL</th>
+          <th>Status</th>
+        </tr>
+        <tr>
+          <td>Navbar Syllabus</td>
+          <td>/docs/syllabus_old.pdf</td>
+          <td>/assets/syllabus-2026.pdf</td>
+          <td><b>200 OK</b></td>
+        </tr>
+        <tr>
+          <td>External Resource</td>
+          <td>http://example.com/portal</td>
+          <td>https://example.com/student-login</td>
+          <td><b>200 OK</b></td>
+        </tr>
+      </table>
+    </section>
+
+    <section>
+      <h2>3. Validating HTML and CSS</h2>
+      <p>Source code was tested against W3C Markup and CSS Validation standards to remove unclosed tags, duplicate IDs, and invalid CSS properties.</p>
+      <table>
+        <tr>
+          <th>File Type</th>
+          <th>Issue Detected</th>
+          <th>Fix Applied</th>
+        </tr>
+        <tr>
+          <td>HTML5 (index.html)</td>
+          <td>Missing &lt;!DOCTYPE html&gt; &amp; unclosed &lt;div&gt;</td>
+          <td>Added standard DOCTYPE and properly closed all tags</td>
+        </tr>
+        <tr>
+          <td>CSS3 (style.css)</td>
+          <td>Invalid property font-color: blue;</td>
+          <td>Replaced with valid syntax color: #1e3a8a;</td>
+        </tr>
+      </table>
+    </section>
+
+    <section>
+      <h2>4. Verifying Accessibility &amp; Responsive Behavior</h2>
+      <p>Verified keyboard navigation, screen-reader friendliness, and multi-device layout scaling across Mobile (375px), Tablet (768px), and Desktop (1440px) viewports.</p>
+      <table>
+        <tr>
+          <th>Audit Area</th>
+          <th>Implementation Technique</th>
+          <th>Verification Result</th>
+        </tr>
+        <tr>
+          <td>Accessibility (WCAG)</td>
+          <td>Added alt attributes to images, lang="en", and high color contrast</td>
+          <td><b>Passed</b></td>
+        </tr>
+        <tr>
+          <td>Responsiveness</td>
+          <td>Used &lt;meta name="viewport"&gt;, Flexbox, and @media queries</td>
+          <td><b>Passed</b></td>
+        </tr>
+      </table>
+    </section>
+
+    <footer>
+      <p>Verified using Chrome DevTools &amp; W3C Validator | Ready for Production Deployment</p>
+    </footer>
+  </main>
+
+</body>
+</html>
