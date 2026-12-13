@@ -1,0 +1,189 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Greenfield Institute of Technology</title>
+  <style>
+    @page {
+      size: A4;
+      margin: 8mm;
+    }
+
+    body {
+      font-family: Arial, sans-serif;
+    }
+    
+    .page {
+      width: 100%;
+      height: 262mm;
+      border: 1px solid #333;
+      display: flex;
+      flex-direction: column;
+      justify-content: space-between;
+    }
+
+    header, footer {
+      background: #1a365d;
+      color: white;
+      text-align: center;
+      padding: 12px;
+    }
+
+    nav {
+      background: #2b6cb0;
+      display: flex;
+      justify-content: center;
+      gap: 30px;
+      padding: 9px;
+    }
+
+    nav a {
+      color: white;
+      text-decoration: none;
+      font-weight: bold;
+    }
+
+    main {
+      padding: 16px 20px;
+      flex-grow: 1;
+      display: flex;
+      flex-direction: column;
+      justify-content: space-around;
+    }
+
+    h2 {
+      color: #1a365d;
+      border-bottom: 2px solid #2b6cb0;
+      margin-bottom: 6px;
+    }
+
+    .row {
+      display: flex;
+      gap: 20px;
+    }
+
+    .card {
+      flex: 1;
+      border: 1px solid #999;
+      padding: 10px 12px;
+    }
+
+    ul {
+      padding-left: 20px;
+    }
+
+    table {
+      width: 100%;
+      border-collapse: collapse;
+    }
+
+    th, td {
+      border: 1px solid #999;
+      padding: 6px 8px;
+      text-align: left;
+    }
+
+    th {
+      background: #eee;
+    }
+
+    @media print {
+      body {
+        -webkit-print-color-adjust: exact;
+        print-color-adjust: exact;
+      }
+    }
+  </style>
+</head>
+<body>
+
+  <div class="page">
+    <header>
+      <h1>Greenfield Institute of Technology</h1>
+      <p>Approved by AICTE | Affiliated to State Technical University</p>
+    </header>
+
+    <nav>
+      <a href="#about">About Us</a>
+      <a href="#courses">Courses</a>
+      <a href="#admissions">Admissions</a>
+      <a href="#contact">Contact</a>
+    </nav>
+
+    <main>
+      <section id="about">
+        <h2>About the College</h2>
+        <p>
+          Established in 2005, Greenfield Institute of Technology is committed to excellence in engineering, computer applications, and management education. Our campus features modern laboratories, a digital library, and dedicated placement training cells.
+        </p>
+      </section>
+
+      <section id="courses" class="row">
+        <div class="card">
+          <h2>Undergraduate Courses</h2>
+          <ul>
+            <li>B.Tech in Computer Science &amp; Engineering</li>
+            <li>B.Tech in Electronics &amp; Communication</li>
+            <li>B.Tech in Mechanical Engineering</li>
+            <li>Bachelor of Computer Applications (BCA)</li>
+          </ul>
+        </div>
+
+        <div class="card">
+          <h2>Campus Facilities</h2>
+          <ul>
+            <li>24/7 High-Speed Wi-Fi Campus</li>
+            <li>Central Library with 50,000+ Volumes</li>
+            <li>Separate Boys &amp; Girls Hostels</li>
+            <li>Industry-Sponsored Innovation Labs</li>
+          </ul>
+        </div>
+      </section>
+
+      <section id="admissions">
+        <h2>Admission Schedule 2026–27</h2>
+        <table>
+          <tr>
+            <th>Event</th>
+            <th>Start Date</th>
+            <th>Last Date</th>
+            <th>Status</th>
+          </tr>
+          <tr>
+            <td>Online Application Form</td>
+            <td>01 May 2026</td>
+            <td>15 June 2026</td>
+            <td>Open</td>
+          </tr>
+          <tr>
+            <td>Entrance Counselling</td>
+            <td>22 June 2026</td>
+            <td>30 June 2026</td>
+            <td>Upcoming</td>
+          </tr>
+          <tr>
+            <td>Commencement of Classes</td>
+            <td>15 July 2026</td>
+            <td>—</td>
+            <td>Scheduled</td>
+          </tr>
+        </table>
+      </section>
+
+      <section id="contact">
+        <h2>Contact Information</h2>
+        <p>
+          <strong>Address:</strong> NH-44, Knowledge Park, Sector 12 | 
+          <strong>Phone:</strong> +91-98765-43210 | 
+          <strong>Email:</strong> <a href="mailto:admissions@greenfield.edu.in">admissions@greenfield.edu.in</a>
+        </p>
+      </section>
+    </main>
+
+    <footer>
+      <p>&copy; 2026 Greenfield Institute of Technology. All Rights Reserved.</p>
+    </footer>
+  </div>
+
+</body>
+</html>
