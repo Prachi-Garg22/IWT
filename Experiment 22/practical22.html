@@ -1,0 +1,169 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>GitHub Pages Deployment</title>
+  <style>
+    * {
+      box-sizing: border-box;
+      margin: 0;
+      padding: 0;
+    }
+
+    body {
+      font-family: Arial, sans-serif;
+      background: #f1f5f9;
+      color: #1e293b;
+      line-height: 1.5;
+    }
+
+    .container {
+      max-width: 960px;
+      margin: 0 auto;
+      padding: 25px;
+      display: flex;
+      flex-direction: column;
+      gap: 20px;
+    }
+
+    header {
+      background: #0f172a;
+      color: #fff;
+      padding: 30px;
+      border-radius: 8px;
+      text-align: center;
+    }
+
+    section {
+      background: #fff;
+      border: 1px solid #cbd5e1;
+      border-left: 5px solid #2563eb;
+      border-radius: 6px;
+      padding: 18px;
+    }
+
+    h2 {
+      color: #1d4ed8;
+      margin-bottom: 8px;
+      font-size: 18px;
+    }
+
+    ul, ol {
+      padding-left: 20px;
+    }
+
+    table {
+      width: 100%;
+      border-collapse: collapse;
+      margin-top: 8px;
+    }
+
+    th, td {
+      border: 1px solid #cbd5e1;
+      padding: 8px;
+      text-align: left;
+    }
+
+    th {
+      background: #e2e8f0;
+    }
+
+    footer {
+      text-align: center;
+      padding: 12px;
+      background: #fff;
+      border: 1px solid #cbd5e1;
+      border-radius: 6px;
+      font-size: 14px;
+    }
+
+    @page {
+      size: A4;
+      margin: 0;
+    }
+
+    @media print {
+      body {
+        background: #fff;
+        -webkit-print-color-adjust: exact;
+        print-color-adjust: exact;
+      }
+
+      .container {
+        width: 210mm;
+        height: 297mm;
+        max-width: none;
+        padding: 12mm;
+        justify-content: space-between;
+      }
+    }
+  </style>
+</head>
+<body>
+
+  <div class="container">
+    <header>
+      <h1>Static Website Deployment on GitHub Pages</h1>
+      <p>Web Development Practical &bull; HTML5 &amp; CSS3</p>
+    </header>
+
+    <section>
+      <h2>1. Project Objective</h2>
+      <p>
+        To build, test, and optimize a lightweight static webpage using HTML5 and CSS3, upload it to a public GitHub repository, and host it live using GitHub Pages.
+      </p>
+    </section>
+
+    <section>
+      <h2>2. Repository &amp; Deployment Steps</h2>
+      <ol>
+        <li><strong>Create Repository:</strong> Created a new public repository on GitHub.</li>
+        <li><strong>Upload Files:</strong> Uploaded <code>index.html</code> into the root folder.</li>
+        <li><strong>Enable GitHub Pages:</strong> Went to <em>Settings &rarr; Pages</em>, selected the <code>main</code> branch and <code>/(root)</code> folder, and saved.</li>
+        <li><strong>Verify Live Site:</strong> Tested the live <code>github.io</code> URL in the browser and print preview.</li>
+      </ol>
+    </section>
+
+    <section>
+      <h2>3. Testing &amp; Optimization Summary</h2>
+      <table>
+        <tr>
+          <th>Check</th>
+          <th>Action Taken</th>
+          <th>Status</th>
+        </tr>
+        <tr>
+          <td><strong>Fast Loading</strong></td>
+          <td>Kept HTML and CSS in a single file to reduce server requests.</td>
+          <td>Passed</td>
+        </tr>
+        <tr>
+          <td><strong>Responsive Design</strong></td>
+          <td>Used <code>max-width: 960px</code> for clean viewing on desktop and mobile screens.</td>
+          <td>Passed</td>
+        </tr>
+        <tr>
+          <td><strong>A4 Print Fit</strong></td>
+          <td>Used <code>@media print</code> with Flexbox to fill one complete A4 sheet on <code>Ctrl + P</code>.</td>
+          <td>Passed</td>
+        </tr>
+      </table>
+    </section>
+
+    <section>
+      <h2>4. Repository &amp; Live Links</h2>
+      <ul>
+        <li><strong>Main File:</strong> <code>index.html</code></li>
+        <li><strong>GitHub Repo:</strong> https://github.com/your-username/your-repo-name</li>
+        <li><strong>Live URL:</strong> https://your-username.github.io/your-repo-name/</li>
+      </ul>
+    </section>
+
+    <footer>
+      Name: [Your Name] &bull; Roll No: [Your Roll No] &bull; Hosted on GitHub Pages
+    </footer>
+  </div>
+
+</body>
+</html>
